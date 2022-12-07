@@ -1,4 +1,4 @@
-Welcome to the Crash-Course-SQL-Data-Wrangling wiki!
+# Welcome to the Crash-Course-SQL-Data-Wrangling wiki!
 
 This project was built for a webinar I presented hosted by [Data Science Dojo](https://datasciencedojo.com/).
 
